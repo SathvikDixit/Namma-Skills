@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite-dev*.log
+.env
+.env.*
+.gradle/
+build/
+*/build/
+.idea/
+*.iml
+local.properties
